@@ -1,7 +1,7 @@
 
 const prefix = 'jasmina-zoo-'+self.registration.scope;
-const name = prefix+'-073577478bcf15e3';
-const files = ["index.html","manifest.webmanifest","icon-192.png","icon-180.png","icon-512.png","assets/index-Bkqk0BG8.css","assets/index-Dke5VsD5.js"];
+const name = prefix+'-eac2d6b63412d7b3';
+const files = ["index.html","manifest.webmanifest","icon-192.png","icon-180.png","icon-512.png","assets/index-BDl0FGuo.css","assets/index-KH1orNW0.js"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(name).then(c=>c.addAll(files.map(f=>new Request(new URL(f,self.registration.scope),{cache:'reload'}))))));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
   for (const k of await caches.keys()) if(k.startsWith(prefix+'-') && k!==name) await caches.delete(k);
